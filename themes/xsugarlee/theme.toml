@@ -1,5 +1,5 @@
 name = "xsugarlee"
-license = "CC BY-NC-SA 4.0"
+license = "MIT"
 licenselink = "https://github.com/xsugarlee/xsugarlee.github.io/blob/main/LICENSE"
 description = "A minimal, monospace-driven Hugo blog theme."
 tags = ["minimal", "monospace", "blog", "responsive", "dark-mode", "code"]
