@@ -24,6 +24,7 @@ menu:
 params:
   description: "A minimal, monospace-driven blog."
   author: "xsugarlee"
+  image: "/images/20260714-003406.png"
   email: "ashurdevprogram@gmail.com"
 
   social:
